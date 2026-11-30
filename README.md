@@ -42,7 +42,7 @@ El proyecto organiza la información en tres categorías principales:
 
 1. Clona este repositorio en tu computadora:
    ```bash
-   git clone https://github.com
+   git clone https://github.com/juanespecheet32-12/Pagina-APIs-Proyecto-Informatico-II.git
    ```
 2. Entra a la carpeta del proyecto:
    ```bash
